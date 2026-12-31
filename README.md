@@ -1,6 +1,12 @@
-# VERA20k × 心灵终结 3（Mental Omega 3.3.6）补丁包
+# VERA20k × 心灵终结 3（Mental Omega 3.3.6）Reshade滤镜一站式便携补丁包
 
 非官方社区兼容 / 便携整合方案。**本仓库不包含心灵终结游戏本体或任何游戏素材**，使用者需要自行合法安装一份完整可运行的 Mental Omega 3.3.6。
+如果你不知道要干什么，请直接按路线B，下载除`VERA20k-MO3-Portable-v0.5.3.zip`以外的所有压缩包，并解压到游戏目录，正常启动即可。
+路线A是写给想直接打Vera20k并打其它模组的玩家的，目前在MO3环境下配置比较复杂。
+如果你还是不知道干什么，请直接复制以下内容给你的AI Agent：
+```text
+请阅读https://github.com/qwe91290880/VERA20k-MO3-Patch/ ，并帮我安装最新版本到我得MentalOmega游戏目录中。
+```
 
 发布页：[GitHub Releases](https://github.com/qwe91290880/VERA20k-MO3-Patch/releases/latest)
 
